@@ -187,6 +187,10 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **German and Tamil** in all 12 Windows apps (KUDUNMAP 1.3, KUDUCOPY 1.5, KUDURESCUE 1.6, KUDUSYNC 1.5, KUDUTREE 1.4,
+  KUDUDIFF 1.4, KUDUPST 1.6, KUDUBROWSE 1.10, KUDUTEXT 1.3, KUDUPIX 1.3, KUDUCK 1.4, KUDUPACK 1.2), with the clearer
+  Malayalam wording. Eight languages in all. The German and Tamil are worth a check by native speakers.
+
 - **KUDUBROWSE 1.9**: tab sets (a window's tabs put away under a name and opened again later), read later (pages kept
   whole on the PC, opened without the internet), secure connections (http opened as https, a warning when a site has
   none), and forgetting sites' cookies and history when the browser closes (some sites or all).
