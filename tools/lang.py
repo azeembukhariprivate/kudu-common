@@ -14,7 +14,7 @@ import os
 import re
 import sys
 
-LANGS = ["ml", "hi", "es", "fr", "ar"]
+LANGS = ["ml", "hi", "es", "fr", "ar", "de", "ta"]
 
 SKIP_FILES = {"SelfTest.cs", "InstallCheck.cs", "SampleDocuments.cs", "Screenshots.cs", "Lang.cs", "LangCommon.cs", "LangUi.cs", "Glyph.cs"}
 
