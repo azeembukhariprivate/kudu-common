@@ -59,7 +59,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] Fill in and sign PDF forms. (1.3)
 - [x] Make PDFs smaller. *(Already in KUDUCK: Compress PDF.)*
 - [x] Resize and watermark many photos at once. (1.5)
-- [ ] Put PDF pages in order by dragging.
+- [x] Put PDF pages in order by dragging. (1.7)
 - [x] PDF pages as pictures (JPG or PNG), for the screen or for printing. (1.6)
 
 ### KUDUBROWSE (web browser)
