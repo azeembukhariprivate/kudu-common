@@ -8,7 +8,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 
 ### KUDUPST (Outlook files)
 - [x] Open several files at once and search across all of them. (1.3)
-- [ ] Find duplicate emails, and export without the copies.
+- [x] Find duplicate emails, and export without the copies. (1.7)
 - [ ] Show whole conversations together.
 - [x] Save the results as a new PST file that Outlook can open. (1.4)
 
@@ -29,20 +29,20 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] A notification when a scheduled backup fails. (1.4; email left out)
 
 ### KUDUCOPY (fast copying)
-- [ ] Check copies byte for byte after copying, with a report.
-- [ ] A queue for several copy jobs; pause, and carry on after a restart.
-- [ ] Limit the speed so the network stays usable.
+- [x] Check copies byte for byte after copying, with a report. *(Already in KUDUCOPY: "Verify copies", "Save checksums…".)*
+- [x] A queue for several copy jobs; pause, and carry on after a restart. *(Already in KUDUCOPY: jobs wait their turn, Pause/Resume, restartable mode.)*
+- [x] Limit the speed so the network stays usable. *(Already in KUDUCOPY's advanced options.)*
 
 ### KUDUPACK (archives)
 - [ ] Repair damaged ZIP files.
 - [ ] Open an archive inside an archive in one step.
 - [ ] Find which archive in a folder holds a given file.
-- [ ] Split and join big archives (for email or USB sticks).
+- [x] Split and join big archives (for email or USB sticks). *(Already in KUDUPACK: "Split into parts"; split archives open and extract.)*
 
 ### KUDUDIFF (comparing files)
 - [x] Compare two folders. (1.2)
 - [x] Compare Word, Excel and PDF files as text (and PowerPoint, .odt, .ods, .odp). (1.3)
-- [ ] Ignore spaces, upper/lower case, or lines matching a pattern.
+- [x] Ignore spaces, upper/lower case, or lines matching a pattern. *(Already in KUDUDIFF's comparison options.)*
 - [ ] Three-way merge. *(Left out of v1 on purpose: a new scope to agree.)*
 
 ### KUDUNMAP (network scans)
@@ -54,7 +54,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 ### KUDUCK (images and PDFs)
 - [x] Copy text from pictures and scanned PDFs (Windows' own text recognition). (1.3)
 - [x] Fill in and sign PDF forms. (1.3)
-- [ ] Make PDFs smaller.
+- [x] Make PDFs smaller. *(Already in KUDUCK: Compress PDF.)*
 - [ ] Resize and watermark many photos at once.
 - [ ] Put PDF pages in order by dragging.
 
