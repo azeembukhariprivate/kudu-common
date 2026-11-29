@@ -38,7 +38,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 ### KUDUPACK (archives)
 - [ ] Repair damaged ZIP files.
 - [ ] Open an archive inside an archive in one step.
-- [ ] Find which archive in a folder holds a given file.
+- [x] Find which archive in a folder holds a given file. (1.3)
 - [x] Split and join big archives (for email or USB sticks). *(Already in KUDUPACK: "Split into parts"; split archives open and extract.)*
 
 ### KUDUDIFF (comparing files)
