@@ -22,6 +22,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
       gives back (to the Recycle Bin). *(Done in KUDUTREE 1.2.)*
 - [x] Find photos that look alike, not only exact copies. (1.5)
 - [ ] Watch a folder over time ("Downloads grew 4 GB this month").
+- [x] Clean up old setup files and files downloaded twice in the Downloads folder. (1.6)
 
 ### KUDUSYNC (keeping folders in step)
 - [x] Keep earlier versions of changed files, so a backup can go back in time. *(Done in KUDUSYNC 1.2: "Earlier versions".)*
