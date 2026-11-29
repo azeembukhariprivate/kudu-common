@@ -20,7 +20,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 ### KUDUTREE (what's taking up space)
 - [x] A "safe to clean" list: temporary files, old Windows update leftovers, browser caches, with how much space each
       gives back (to the Recycle Bin). *(Done in KUDUTREE 1.2.)*
-- [ ] Find photos that look alike, not only exact copies.
+- [x] Find photos that look alike, not only exact copies. (1.5)
 - [ ] Watch a folder over time ("Downloads grew 4 GB this month").
 
 ### KUDUSYNC (keeping folders in step)
