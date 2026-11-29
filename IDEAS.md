@@ -70,7 +70,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
       the password. *(Done in 1.7.)*
 - [x] Secure connections only: warn before opening a site without https. *(Done in 1.9.)*
 - [x] Clear when closing: forget cookies and history when the browser closes, for some sites or all. *(Done in 1.9.)*
-- [ ] A page of what each site may use (camera, microphone, location, notifications), with a way to take it back.
+- [x] A page of what each site may use (camera, microphone, location, notifications), with a way to take it back. (1.11)
 - [ ] Chrome extensions (the engine can load them). *(Extensions can read the pages you visit, so this needs care to
       keep the "collects nothing" promise.)*
 - [ ] The same bookmarks and passwords on two PCs without an account: an encrypted copy in a folder you choose
