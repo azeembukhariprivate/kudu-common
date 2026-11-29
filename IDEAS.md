@@ -55,7 +55,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] Copy text from pictures and scanned PDFs (Windows' own text recognition). (1.3)
 - [x] Fill in and sign PDF forms. (1.3)
 - [x] Make PDFs smaller. *(Already in KUDUCK: Compress PDF.)*
-- [ ] Resize and watermark many photos at once.
+- [x] Resize and watermark many photos at once. (1.5)
 - [ ] Put PDF pages in order by dragging.
 
 ### KUDUBROWSE (web browser)
