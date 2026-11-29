@@ -28,6 +28,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] Keep earlier versions of changed files, so a backup can go back in time. *(Done in KUDUSYNC 1.2: "Earlier versions".)*
 - [ ] Back up to a NAS or network share, reconnecting by itself.
 - [x] A notification when a scheduled backup fails. (1.4; email left out)
+- [x] Restore everything from a backup in one go, for when a PC dies (which backup, from when, where to). (1.6)
 
 ### KUDUCOPY (fast copying)
 - [x] Check copies byte for byte after copying, with a report. *(Already in KUDUCOPY: "Verify copies", "Save checksums…".)*
