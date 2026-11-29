@@ -52,6 +52,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] A drawing of the network. (1.1)
 - [x] Scheduled scans with alerts. (1.1)
 - [x] A note in plain words on what each open port could risk. (1.1)
+- [x] "Is my router safe?": a one-click check of the router with plain advice. (1.4)
 
 ### KUDUCK (images and PDFs)
 - [x] Copy text from pictures and scanned PDFs (Windows' own text recognition). (1.3)
