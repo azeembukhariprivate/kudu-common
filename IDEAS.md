@@ -21,7 +21,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] A "safe to clean" list: temporary files, old Windows update leftovers, browser caches, with how much space each
       gives back (to the Recycle Bin). *(Done in KUDUTREE 1.2.)*
 - [x] Find photos that look alike, not only exact copies. (1.5)
-- [ ] Watch a folder over time ("Downloads grew 4 GB this month").
+- [x] Watch a folder over time ("Downloads grew 4 GB this month"). (1.7: the "Over time" tab)
 - [x] Clean up old setup files and files downloaded twice in the Downloads folder. (1.6)
 
 ### KUDUSYNC (keeping folders in step)
@@ -104,8 +104,8 @@ Suggested first: tabs down the side, find any tab, mute a tab, the floating vide
 The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier versions of files, KUDUPST's search across files) are done.
 
 ### KUDUPIX (photos and videos)
-- [ ] A map of where photos were taken (pins from the place stored in photos; map pictures from OpenStreetMap, the only
-      part that goes online, and only while the map is open).
+- [x] A map of where photos were taken (pins from the place stored in photos; map pictures from OpenStreetMap, the only
+      part that goes online, and only while the map is open, after asking once). (1.4)
 - [x] People: find faces, group the same person, name them once (on the PC with a small face model, nothing sent). (1.1)
 
 ## New apps
