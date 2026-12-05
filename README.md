@@ -5,7 +5,8 @@ Shared code for the KUDU Windows apps: [KUDUNMAP](https://github.com/azeembukhar
 [KUDUSYNC](https://github.com/azeembukhariprivate/kudusync), [KUDUTREE](https://github.com/azeembukhariprivate/kudutree),
 [KUDUDIFF](https://github.com/azeembukhariprivate/kududiff),
 [KUDUPST](https://github.com/azeembukhariprivate/kudupst), [KUDUBROWSE](https://github.com/azeembukhariprivate/kudubrowse),
-[KUDUTEXT](https://github.com/azeembukhariprivate/kudutext) and [KUDUPIX](https://github.com/azeembukhariprivate/kudupix).
+[KUDUTEXT](https://github.com/azeembukhariprivate/kudutext), [KUDUPIX](https://github.com/azeembukhariprivate/kudupix)
+and [KUDUPASS](https://github.com/azeembukhariprivate/kudupass).
 
 The same building blocks used to be copied into each app by hand, so a fix made in one app didn't always reach the
 others. Now they live here, and a script copies them into every app.
@@ -43,7 +44,7 @@ The shared files use the namespace `KuduApp`; the copy in each app gets the app'
 2. Copy it into the apps (with the apps cloned next to this folder):
 
    ```
-   python sync.py ../kudunmap ../kuducopy ../kudurescue ../kudusync ../kudutree ../kududiff ../kudupst ../kudubrowse ../kudutext ../kudupix
+   python sync.py ../kudunmap ../kuducopy ../kudurescue ../kudusync ../kudutree ../kududiff ../kudupst ../kudubrowse ../kudutext ../kudupix ../kudupass
    ```
 
 3. Commit and push each app. Its build tests it again on Windows and, if the version number went up, releases it.

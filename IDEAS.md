@@ -121,8 +121,8 @@ The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier v
       picture.
 - [ ] **KUDUREMOVE**: uninstall apps completely, leftover files and settings included, with an undo.
 - [ ] **KUDUMAIL**: back up a Gmail or Outlook.com mailbox to the PC (to read and search with KUDUPST).
-- [ ] **KUDUVAULT**: an offline password manager with a strongly encrypted file only you hold. *(Very sensitive: only
-      with extra care.)*
+- [x] **KUDUVAULT**: an offline password manager with a strongly encrypted file only you hold. *(Very sensitive: only
+      with extra care.)* Done as KUDUPASS 1.0 (see "Done").
 - [ ] **KUDURENAME**: rename thousands of files at once by pattern, date taken or music details, with a preview.
 
 ### Web apps (run in the browser, nothing uploaded, like KUDUTUNES)
@@ -141,7 +141,7 @@ The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier v
 - [ ] **KUDUDATA**: open huge CSV, JSON and SQLite files straight away: a table, filters, search, saving a filtered part.
 
 Suggested next, when new apps are wanted again: KUDUSHRINK, KUDUSNAP and KUDUREMOVE (wanted by many, low risk), then the
-PDF editor web app. KUDUCLONE and KUDUVAULT only once there are people to test them: mistakes there cost people their data.
+PDF editor web app. KUDUCLONE only once there are people to test them: mistakes there cost people their data.
 
 **On hold (Azeem, November 2026): no new apps for now. The apps already made are improved first.**
 
@@ -190,6 +190,13 @@ In this order, each as its own version:
 Then: listing the apps in winget (agreed 24 November 2026: each new version sent by itself from kudu-common every day; KUDUCOPY first, the other 11 once it is merged; built, but on hold until Azeem finishes testing the apps), and perhaps the Microsoft Store.
 
 ## Done
+
+- **KUDUPASS 1.0** (new app, its own repository `kudupass`, December 2026, choices made by Claude as Azeem asked): a
+  password manager with no account and no server. One `.kudupass` file locked with XChaCha20-Poly1305 and Argon2id
+  (libsodium), an emergency sheet for a forgotten master password, an optional key file, spare copies, changes from two
+  PCs joined, sign-in codes, cards and notes, a password maker and check (with an optional leak check), Windows Hello,
+  typing into the window behind, CSV in from browsers and password apps, a KeePass copy out. It hasn't had an outside
+  security review yet; one is worth getting before people rely on it.
 
 - **German and Tamil** in all 12 Windows apps (KUDUNMAP 1.3, KUDUCOPY 1.5, KUDURESCUE 1.6, KUDUSYNC 1.5, KUDUTREE 1.4,
   KUDUDIFF 1.4, KUDUPST 1.6, KUDUBROWSE 1.10, KUDUTEXT 1.3, KUDUPIX 1.3, KUDUCK 1.4, KUDUPACK 1.2), with the clearer

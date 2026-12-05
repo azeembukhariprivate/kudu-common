@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app: [kudunmap, kuducopy, kudurescue, kudusync, kudutree, kududiff, kudupst, kudubrowse, kudutext, kudupix]
+        app: [kudunmap, kuducopy, kudurescue, kudusync, kudutree, kududiff, kudupst, kudubrowse, kudutext, kudupix, kudupass]
 
     steps:
       - name: Check out
@@ -51,7 +51,7 @@ jobs:
       - name: Get the apps
         run: |
           mkdir apps
-          for a in kudunmap kuducopy kudurescue kudusync kudutree kududiff kudupst kudubrowse kudutext kudupix kudupack kuduck; do
+          for a in kudunmap kuducopy kudurescue kudusync kudutree kududiff kudupst kudubrowse kudutext kudupix kudupass kudupack kuduck; do
             git clone --depth 1 "https://github.com/azeembukhariprivate/$a" "apps/$a"
           done
 
