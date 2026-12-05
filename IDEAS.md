@@ -9,7 +9,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 ### KUDUPST (Outlook files)
 - [x] Open several files at once and search across all of them. (1.3)
 - [x] Find duplicate emails, and export without the copies. (1.7)
-- [ ] Show whole conversations together.
+- [x] Show whole conversations together. (1.8)
 - [x] Save the results as a new PST file that Outlook can open. (1.4)
 
 ### KUDURESCUE (getting deleted files back)
@@ -190,6 +190,11 @@ In this order, each as its own version:
 Then: listing the apps in winget (agreed 24 November 2026: each new version sent by itself from kudu-common every day; KUDUCOPY first, the other 11 once it is merged; built, but on hold until Azeem finishes testing the apps), and perhaps the Microsoft Store.
 
 ## Done
+
+- **KUDUPST 1.8** (choices made by Claude as Azeem asked): "Show the whole conversation" in the list's right-click
+  menu lists an email with the ones before and after it, oldest first, from every open file. Emails go together when one
+  answers another, when Outlook marked them as one conversation, or when a reply has the same subject as an earlier email
+  and someone in common (so newsletters with the same subject stay apart).
 
 - **KUDUPASS 1.0** (new app, its own repository `kudupass`, December 2026, choices made by Claude as Azeem asked): a
   password manager with no account and no server. One `.kudupass` file locked with XChaCha20-Poly1305 and Argon2id
