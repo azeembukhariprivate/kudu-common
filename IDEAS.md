@@ -36,8 +36,8 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] Limit the speed so the network stays usable. *(Already in KUDUCOPY's advanced options.)*
 
 ### KUDUPACK (archives)
-- [ ] Repair damaged ZIP files.
-- [ ] Open an archive inside an archive in one step.
+- [x] Repair damaged ZIP files. (1.4)
+- [x] Open an archive inside an archive in one step. (1.5)
 - [x] Find which archive in a folder holds a given file. (1.3)
 - [x] Split and join big archives (for email or USB sticks). *(Already in KUDUPACK: "Split into parts"; split archives open and extract.)*
 
@@ -191,6 +191,11 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **KUDUPACK 1.4 and 1.5** (choices made by Claude as Azeem asked): "Repair a ZIP…" saves every file that's still whole
+  in a damaged ZIP (also one cut short, or with its list of files gone) into "name (repaired).zip" beside it, and says
+  which files couldn't be saved and why; the damaged file is never changed. It's also offered when a ZIP won't open or
+  its test finds errors. An archive inside an archive opens in the same window with a double-click; "Back to …" goes
+  back out, and extracting from it goes next to the archive first opened.
 - **KUDUSYNC 1.7** (choices made by Claude as Azeem asked): when a network folder goes away in the middle of a sync,
   KUDUSYNC waits for it (about two minutes for a scheduled backup), connects again and carries on from the file it was
   on. A network drive that's asleep is woken up (its address is noted while it's reachable; only on the home or office
