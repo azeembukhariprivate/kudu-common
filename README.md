@@ -26,9 +26,19 @@ so downloading or cloning an app is all you need.
 | `Core/Unelevated.cs` | Opens things through File Explorer's desktop with normal rights |
 | `Core/UpdateChecker.cs` | Asks GitHub for the latest release |
 | `Core/Args.cs` | Quotes and splits command-line arguments |
+| `Core/Scripting.cs` | Commands for scripts: reading the command line (`ScriptArgs`), writing results (`ScriptOutput`), the exit codes (`ScriptExit`) |
 | `Views/Dialogs.cs` | Message boxes, file and folder pickers |
 | `Views/Screenshots.cs` | The self-test's pictures of every window |
 | `Views/SafetyNet.cs` | A plain message when the app has to close after an error behind the window |
+
+`cli/` is the console helper: each app's workflow builds it and puts it next to the app as `<APP>.com`. Typed in a
+console or a script, `kududiff` finds `KUDUDIFF.com` before `KUDUDIFF.exe`; the helper runs the .exe with the same
+command line, waits for it, passes its output on and ends with its exit code (with nothing after the name, it just
+opens the app). `sync.py` copies it into each app's own `cli/` folder.
+
+The apps' script commands use the same exit codes: 0 done (for a comparison: the same), 1 done and something was
+found (differences, problems), 2 the command line was wrong, 3 it couldn't be done. What they print stays in English,
+so scripts can read it, and `--help` lists them.
 
 Each app keeps for itself:
 - `Core/AppDetails.cs`: its name and repository (plus anything only it needs, such as KUDUNMAP's Nmap links).
@@ -83,7 +93,8 @@ New KUDU apps (C# screens, .NET Framework 4.8, like KUDUTREE) use this shared co
 3. **Check the shared code in its build.** Copy the "Shared code matches kudu-common" step from any app's
    `.github/workflows/build.yml` (for example
    [KUDUTREE's](https://github.com/azeembukhariprivate/kudutree/blob/main/.github/workflows/build.yml)) into the new
-   app's workflow, after "Is this a new version?". Add the "Shared code" note to its README too.
+   app's workflow, after "Is this a new version?", and the "Build the console helper" step after its Build step.
+   Add the "Shared code" note to its README too.
 4. **Test future changes against it.** Add the app to the `app:` list in this repository's
    `.github/workflows/check.yml`, so every change here is built and tested with the new app as well. (The app needs
    a test project at `tests/KUDUNEW.Tests`, as the others have.)

@@ -28,6 +28,13 @@ repository, not a library or package: `sync.py` copies the files in `shared/` in
 
 KUDUPACK and KUDUCK don't use kudu-common.
 
+## Commands for scripts
+
+`shared/Core/Scripting.cs` (`ScriptArgs`, `ScriptOutput`, `ScriptExit`) and the console helper in `cli/` (built as
+`<APP>.com` next to each app) let every app run commands without a window: exit codes 0 done, 1 something found, 2
+wrong command line, 3 couldn't be done. Each app's commands are its own (`Core/Commands.cs`), run by `Program.Main`
+before anything else; their output stays in English (the file carries "lang.py: only Lang.T texts").
+
 ## Other languages
 
 `shared/Core/Lang.cs` puts a text into the chosen language (English, Malayalam, Hindi, Spanish, French, Arabic, German, Tamil) and

@@ -36,6 +36,9 @@ jobs:
           APP=$(echo "${{ matrix.app }}" | tr a-z A-Z)
           dotnet build "app/src/$APP/$APP.csproj" -c Release
 
+      - name: Build its console helper
+        run: dotnet build app/cli/KuduCli.csproj -c Release
+
       - name: Run ${{ matrix.app }}'s tests
         run: |
           APP=$(echo "${{ matrix.app }}" | tr a-z A-Z)
