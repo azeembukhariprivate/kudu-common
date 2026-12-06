@@ -15,7 +15,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 ### KUDURESCUE (getting deleted files back)
 - [x] Preview more kinds of files (videos, Office documents) before getting them back. (1.5)
 - [x] Repair photos and Office files that come back only partly whole. (1.5)
-- [ ] More kinds of drives (memory cards and USB sticks formatted on a Mac or a camera).
+- [x] More kinds of drives (memory cards and USB sticks formatted on a Mac or a camera). (1.7)
 
 ### KUDUTREE (what's taking up space)
 - [x] A "safe to clean" list: temporary files, old Windows update leftovers, browser caches, with how much space each
@@ -191,6 +191,11 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **KUDURESCUE 1.7** (choices made by Claude as Azeem asked): Mac OS Extended drives are read directly, deleted files
+  coming back with their names and folders from older copies of the drive's list of files (in its journal and parts no
+  longer used); APFS drives go to Deep scan. "Drives with no letter…" lists every disk, so a card Windows can't read
+  (and gives no letter) can still be chosen; while a whole disk is scanned, none of its drives can take the recovered
+  files. Cameras use FAT32 or exFAT, which were already read.
 - **KUDUPST 1.8** (choices made by Claude as Azeem asked): "Show the whole conversation" in the list's right-click
   menu lists an email with the ones before and after it, oldest first, from every open file. Emails go together when one
   answers another, when Outlook marked them as one conversation, or when a reply has the same subject as an earlier email
