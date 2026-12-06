@@ -75,8 +75,8 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] Secure connections only: warn before opening a site without https. *(Done in 1.9.)*
 - [x] Clear when closing: forget cookies and history when the browser closes, for some sites or all. *(Done in 1.9.)*
 - [x] A page of what each site may use (camera, microphone, location, notifications), with a way to take it back. (1.11)
-- [ ] Chrome extensions (the engine can load them). *(Extensions can read the pages you visit, so this needs care to
-      keep the "collects nothing" promise.)*
+- [x] Chrome extensions (the engine can load them). *(Extensions can read the pages you visit, so this needs care to
+      keep the "collects nothing" promise.)* (1.15)
 - [x] The same bookmarks and passwords on two PCs without an account: an encrypted copy in a folder you choose
       (OneDrive, Google Drive). (1.14)
 - [x] Sites as apps: WhatsApp Web or Gmail in its own window with its own taskbar icon. (1.13)
@@ -191,6 +191,14 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **KUDUBROWSE 1.15** (choices made by Claude as Azeem asked): Chrome extensions, from the Chrome Web Store (paste the
+  extension's address; the package is downloaded from Google only then) or from an unpacked folder. Before one is
+  added, a window says in plain words what it will be able to do, warns that extensions are made by others and can
+  send what they see, and says when it comes from a folder nobody has checked. Store packages are checked before
+  anything is unpacked: the id must be the one asked for and come from the key that signed it, so a changed or swapped
+  package is refused; the extension keeps its store id. They never run in private windows. As the engine has no
+  toolbar for them, an extension's pop-up and options open in a tab. Menu › Extensions turns them on and off and
+  removes them (with what they kept).
 - **KUDUBROWSE 1.14** (choices made by Claude as Azeem asked): Settings › Your other PCs keeps one encrypted copy of the
   bookmarks and passwords in a folder the PCs share (OneDrive, Google Drive, a USB stick, a NAS), locked with a sync
   password chosen once and typed on each PC (at least 12 letters; never kept, only the keys made from it, locked to the
