@@ -26,7 +26,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 
 ### KUDUSYNC (keeping folders in step)
 - [x] Keep earlier versions of changed files, so a backup can go back in time. *(Done in KUDUSYNC 1.2: "Earlier versions".)*
-- [ ] Back up to a NAS or network share, reconnecting by itself.
+- [x] Back up to a NAS or network share, reconnecting by itself. (1.7)
 - [x] A notification when a scheduled backup fails. (1.4; email left out)
 - [x] Restore everything from a backup in one go, for when a PC dies (which backup, from when, where to). (1.6)
 
@@ -191,6 +191,12 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **KUDUSYNC 1.7** (choices made by Claude as Azeem asked): when a network folder goes away in the middle of a sync,
+  KUDUSYNC waits for it (about two minutes for a scheduled backup), connects again and carries on from the file it was
+  on. A network drive that's asleep is woken up (its address is noted while it's reachable; only on the home or office
+  network). A scheduled backup that couldn't reach its folder runs by itself once the folder is back (checked every 5
+  minutes by the icon by the clock). Drive letters for network folders are kept as the folder's network path, so a
+  scheduled backup works before the letter is connected.
 - **KUDURESCUE 1.7** (choices made by Claude as Azeem asked): Mac OS Extended drives are read directly, deleted files
   coming back with their names and folders from older copies of the drive's list of files (in its journal and parts no
   longer used); APFS drives go to Deep scan. "Drives with no letter…" lists every disk, so a card Windows can't read
