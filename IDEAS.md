@@ -79,7 +79,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
       keep the "collects nothing" promise.)*
 - [ ] The same bookmarks and passwords on two PCs without an account: an encrypted copy in a folder you choose
       (OneDrive, Google Drive).
-- [ ] Sites as apps: WhatsApp Web or Gmail in its own window with its own taskbar icon.
+- [x] Sites as apps: WhatsApp Web or Gmail in its own window with its own taskbar icon. (1.13)
 - [x] Send a page to your phone with a QR code of its address. (1.12)
 
 Suggested first: tabs down the side, find any tab, mute a tab, the floating video and dark pages; then the sign-in codes.
@@ -191,6 +191,12 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **KUDUBROWSE 1.13** (choices made by Claude as Azeem asked): "Make this site an app..." in the menu turns the page into
+  an app: its own window with no tab strip, its own name (suggested from the page's title), the site's picture (else
+  its first letter), its own button on the taskbar, and a shortcut in the Start menu's "KUDUBROWSE apps" folder (and on
+  the desktop when ticked). It opens in the room it was made in, remembers where its window was, and sends new tabs and
+  links that open a window to the browser. "Site apps" lists them to open or remove; uninstalling removes only the
+  shortcuts that still start an app.
 - **KUDUBROWSE 1.12** (choices made by Claude as Azeem asked): "Open on your phone" (the menu, a tab's right-click menu,
   and About) shows the page's address as a QR code to point a phone's camera at. The code is made on the PC by the
   browser's own QR maker (checked square for square against another one), so nothing is sent anywhere. Pages on the home
