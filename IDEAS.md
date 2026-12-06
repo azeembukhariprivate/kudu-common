@@ -45,7 +45,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] Compare two folders. (1.2)
 - [x] Compare Word, Excel and PDF files as text (and PowerPoint, .odt, .ods, .odp). (1.3)
 - [x] Ignore spaces, upper/lower case, or lines matching a pattern. *(Already in KUDUDIFF's comparison options.)*
-- [ ] Three-way merge. *(Left out of v1 on purpose: a new scope to agree.)*
+- [x] Three-way merge. (1.5)
 
 ### KUDUNMAP (network scans)
 - [x] Save scans and compare them ("a new device appeared", "port 3389 opened"). (1.0)
@@ -191,6 +191,11 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **KUDUDIFF 1.5** (choices made by Claude as Azeem asked): "Merge" puts together two changed copies of a file using the
+  original they came from. Changes made on one side only, or the same way on both, are taken by themselves; each
+  conflict shows both copies with Use yours / Use theirs / both / the original / Write it yourself. Save as a new file,
+  or over yours (the old one kept as .bak); undecided conflicts are saved with Git's usual marks. It also works as Git's
+  merge tool (`--merge original yours theirs --output result`).
 - **KUDUPACK 1.4 and 1.5** (choices made by Claude as Azeem asked): "Repair a ZIP…" saves every file that's still whole
   in a damaged ZIP (also one cut short, or with its list of files gone) into "name (repaired).zip" beside it, and says
   which files couldn't be saved and why; the damaged file is never changed. It's also offered when a ZIP won't open or
