@@ -77,8 +77,8 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] A page of what each site may use (camera, microphone, location, notifications), with a way to take it back. (1.11)
 - [ ] Chrome extensions (the engine can load them). *(Extensions can read the pages you visit, so this needs care to
       keep the "collects nothing" promise.)*
-- [ ] The same bookmarks and passwords on two PCs without an account: an encrypted copy in a folder you choose
-      (OneDrive, Google Drive).
+- [x] The same bookmarks and passwords on two PCs without an account: an encrypted copy in a folder you choose
+      (OneDrive, Google Drive). (1.14)
 - [x] Sites as apps: WhatsApp Web or Gmail in its own window with its own taskbar icon. (1.13)
 - [x] Send a page to your phone with a QR code of its address. (1.12)
 
@@ -191,6 +191,13 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **KUDUBROWSE 1.14** (choices made by Claude as Azeem asked): Settings › Your other PCs keeps one encrypted copy of the
+  bookmarks and passwords in a folder the PCs share (OneDrive, Google Drive, a USB stick, a NAS), locked with a sync
+  password chosen once and typed on each PC (at least 12 letters; never kept, only the keys made from it, locked to the
+  Windows user). AES-256, with every byte checked before opening. Each PC merges with the copy and with what was there
+  at its last sync, so additions, changes and removals reach the other PCs; a change beats a removal, a password
+  changed on two PCs takes the later one. Extra copies a cloud drive makes are merged and removed; a copy locked with
+  another password is never written over. No account, and the browser itself sends nothing anywhere.
 - **KUDUBROWSE 1.13** (choices made by Claude as Azeem asked): "Make this site an app..." in the menu turns the page into
   an app: its own window with no tab strip, its own name (suggested from the page's title), the site's picture (else
   its first letter), its own button on the taskbar, and a shortcut in the Start menu's "KUDUBROWSE apps" folder (and on
