@@ -93,8 +93,7 @@ Suggested first: tabs down the side, find any tab, mute a tab, the floating vide
 
 ### KUDUTEXT (speech to text)
 - [x] Say who is speaking (on the PC, with a small model). (1.2)
-- [ ] A short summary of a long recording. *(Needs a large model on the PC or sending the text to a service; the second
-      would break "nothing leaves your PC".)*
+- [x] A short summary of a long recording (on the PC, with a model downloaded once). (1.4)
 
 ### All the apps (through kudu-common)
 - [x] Other languages for the apps' text. (November 2026)
@@ -191,6 +190,13 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **KUDUTEXT 1.4** (choices made by Claude as Azeem asked): a short summary of a finished file, made on the PC so
+  nothing leaves it. A *Summary* button on each finished row opens a window that writes what it's about, the main points
+  and anything to do. The summary model (Qwen3, 2.5 GB, Apache-2.0, checked by its checksum) is downloaded once, the
+  first time; llama.cpp's server, built from its source by the workflow, reads the text on this PC and closes with the
+  app. Long recordings are read part by part and the notes put together. The summary is kept for next time, can be
+  changed, copied or saved as a text file, and Settings can remove the model. The self-test makes real summaries with a
+  small model.
 - **KUDUBROWSE 1.15** (choices made by Claude as Azeem asked): Chrome extensions, from the Chrome Web Store (paste the
   extension's address; the package is downloaded from Google only then) or from an unpacked folder. Before one is
   added, a window says in plain words what it will be able to do, warns that extensions are made by others and can
