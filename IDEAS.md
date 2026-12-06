@@ -80,7 +80,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [ ] The same bookmarks and passwords on two PCs without an account: an encrypted copy in a folder you choose
       (OneDrive, Google Drive).
 - [ ] Sites as apps: WhatsApp Web or Gmail in its own window with its own taskbar icon.
-- [ ] Send a page to your phone with a QR code of its address.
+- [x] Send a page to your phone with a QR code of its address. (1.12)
 
 Suggested first: tabs down the side, find any tab, mute a tab, the floating video and dark pages; then the sign-in codes.
 
@@ -191,6 +191,10 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
 
 ## Done
 
+- **KUDUBROWSE 1.12** (choices made by Claude as Azeem asked): "Open on your phone" (the menu, a tab's right-click menu,
+  and About) shows the page's address as a QR code to point a phone's camera at. The code is made on the PC by the
+  browser's own QR maker (checked square for square against another one), so nothing is sent anywhere. Pages on the home
+  network get a note that the phone must be on the same Wi-Fi; the address can be copied and the code saved as a picture.
 - **KUDUDIFF 1.5** (choices made by Claude as Azeem asked): "Merge" puts together two changed copies of a file using the
   original they came from. Changes made on one side only, or the same way on both, are taken by themselves; each
   conflict shows both copies with Use yours / Use theirs / both / the original / Write it yourself. Save as a new file,
