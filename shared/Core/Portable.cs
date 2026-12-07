@@ -3,7 +3,7 @@
 // settings along. The portable zip comes with that file. The first time a portable copy starts on a PC that already
 // has the app's settings and files, it brings them along (leaving out what can be made again, AppInfo.PortableLeaveOut).
 // Things that make Windows itself do something (Explorer's menu, starting with Windows, scheduled tasks) still go into
-// Windows when they're switched on.
+// Windows when they're switched on. lang.py: only Lang.T texts
 using System;
 using System.Collections.Generic;
 using System.IO;
