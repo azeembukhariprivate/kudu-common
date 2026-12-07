@@ -200,8 +200,9 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
   KUDUNMAP 1.6, KUDURESCUE 1.9, KUDUSYNC 1.9 (its pairs and logs were already kept there; now its settings too),
   KUDUPST 1.10, KUDUBROWSE 1.17 (sign-ins to websites stay with the PC; saved passwords are locked to the Windows
   account, so on another PC they're set aside, not lost), KUDUTEXT 1.6 (models and FFmpeg are downloaded again),
-  KUDUPIX 1.6, KUDUPASS 1.2 (Windows Hello stays with its PC). KUDUPACK and KUDUCK, which don't use kudu-common, are
-  left for later.
+  KUDUPIX 1.6, KUDUPASS 1.2 (Windows Hello stays with its PC), and KUDUPACK 1.6 (its own copy of `Portable.cs`, as
+  with `Lang.cs`; it keeps only settings). KUDUCK, which doesn't use kudu-common and has no portable copy (only the
+  installer), is left for later.
 
 - **Commands for scripts in every app through kudu-common** (choices made by Claude as Azeem asked): each app has
   commands that run without a window, print plain English lines a script can read and end with the same exit codes
