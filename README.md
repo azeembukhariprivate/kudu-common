@@ -26,6 +26,7 @@ so downloading or cloning an app is all you need.
 | `Core/Unelevated.cs` | Opens things through File Explorer's desktop with normal rights |
 | `Core/UpdateChecker.cs` | Asks GitHub for the latest release |
 | `Core/Args.cs` | Quotes and splits command-line arguments |
+| `Core/Portable.cs` | Portable mode: a `<APP>.portable` file next to the app keeps settings (`SettingsStore`) and files (`Portable.Place`) in a `Data` folder beside it; each app lists what a new portable copy leaves behind in `AppInfo.PortableLeaveOut` |
 | `Core/Scripting.cs` | Commands for scripts: reading the command line (`ScriptArgs`), writing results (`ScriptOutput`), the exit codes (`ScriptExit`) |
 | `Views/Dialogs.cs` | Message boxes, file and folder pickers |
 | `Views/Screenshots.cs` | The self-test's pictures of every window |

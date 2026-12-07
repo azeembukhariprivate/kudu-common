@@ -35,6 +35,15 @@ KUDUPACK and KUDUCK don't use kudu-common.
 wrong command line, 3 couldn't be done. Each app's commands are its own (`Core/Commands.cs`), run by `Program.Main`
 before anything else; their output stays in English (the file carries "lang.py: only Lang.T texts").
 
+## Portable mode
+
+`shared/Core/Portable.cs`: a `<APP>.portable` file next to the exe (the workflows put it in the portable zip) makes the
+app keep its settings in `Data\settings.txt` (`SettingsStore.Get/Set`, which the apps' `Settings` and `LangUi` use
+instead of the registry) and its files in `Data\` (`Portable.Folder`, `Portable.Place`). `Portable.Start()` is the
+first line of `Main`: a new portable copy brings this PC's settings and files, leaving out
+`AppInfo.PortableLeaveOut` (lower-case names; each app's in its `Core/AppDetails.cs`). Each app's tests have
+`PortableTests`, and its self-test a "Portable mode" step.
+
 ## Other languages
 
 `shared/Core/Lang.cs` puts a text into the chosen language (English, Malayalam, Hindi, Spanish, French, Arabic, German, Tamil) and

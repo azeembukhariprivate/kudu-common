@@ -98,7 +98,7 @@ Suggested first: tabs down the side, find any tab, mute a tab, the floating vide
 ### All the apps (through kudu-common)
 - [x] Other languages for the apps' text. (November 2026)
 - [x] Command-line options, for scripts. (December 2026; not KUDUPACK or KUDUCK, see Done)
-- [ ] A portable mode that keeps settings next to the app instead of in the registry.
+- [x] A portable mode that keeps settings next to the app instead of in the registry. (December 2026; see Done)
 
 The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier versions of files, KUDUPST's search across files) are done.
 
@@ -189,6 +189,19 @@ In this order, each as its own version:
 Then: listing the apps in winget (agreed 24 November 2026: each new version sent by itself from kudu-common every day; KUDUCOPY first, the other 11 once it is merged; built, but on hold until Azeem finishes testing the apps), and perhaps the Microsoft Store.
 
 ## Done
+
+- **A portable mode in every app through kudu-common** (choices made by Claude as Azeem asked): the portable zip now
+  carries a `<APP>.portable` file, and a copy run from it (on a USB stick, say) keeps its settings in
+  `Data\settings.txt` and everything it saves in `Data\` next to it, instead of the registry and %LocalAppData%
+  (`shared/Core/Portable.cs`: `Portable`, `SettingsStore`). Its first start brings along the settings and files the app
+  already has on that PC, leaving out what is big or made again (`AppInfo.PortableLeaveOut`). Things that make Windows
+  itself do something (Explorer's menu, starting with Windows, scheduled tasks, file types) still go into Windows when
+  switched on. Deleting the .portable file goes back to the usual places. KUDUTREE 1.9, KUDUDIFF 1.7, KUDUCOPY 1.7,
+  KUDUNMAP 1.6, KUDURESCUE 1.9, KUDUSYNC 1.9 (its pairs and logs were already kept there; now its settings too),
+  KUDUPST 1.10, KUDUBROWSE 1.17 (sign-ins to websites stay with the PC; saved passwords are locked to the Windows
+  account, so on another PC they're set aside, not lost), KUDUTEXT 1.6 (models and FFmpeg are downloaded again),
+  KUDUPIX 1.6, KUDUPASS 1.2 (Windows Hello stays with its PC). KUDUPACK and KUDUCK, which don't use kudu-common, are
+  left for later.
 
 - **Commands for scripts in every app through kudu-common** (choices made by Claude as Azeem asked): each app has
   commands that run without a window, print plain English lines a script can read and end with the same exit codes
