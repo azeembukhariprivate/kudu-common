@@ -97,7 +97,7 @@ Suggested first: tabs down the side, find any tab, mute a tab, the floating vide
 
 ### All the apps (through kudu-common)
 - [x] Other languages for the apps' text. (November 2026)
-- [ ] Command-line options, for scripts.
+- [x] Command-line options, for scripts. (December 2026; not KUDUPACK or KUDUCK, see Done)
 - [ ] A portable mode that keeps settings next to the app instead of in the registry.
 
 The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier versions of files, KUDUPST's search across files) are done.
@@ -189,6 +189,22 @@ In this order, each as its own version:
 Then: listing the apps in winget (agreed 24 November 2026: each new version sent by itself from kudu-common every day; KUDUCOPY first, the other 11 once it is merged; built, but on hold until Azeem finishes testing the apps), and perhaps the Microsoft Store.
 
 ## Done
+
+- **Commands for scripts in every app through kudu-common** (choices made by Claude as Azeem asked): each app has
+  commands that run without a window, print plain English lines a script can read and end with the same exit codes
+  (0 done, 1 something found, 2 wrong command line, 3 couldn't). They share `Core/Scripting.cs` and a small console
+  helper (`cli/`, built as `<APP>.com` next to the app, so a console waits for it and gets its output); each build tries
+  it from PowerShell and a batch file, and the self-tests run the commands too. KUDUDIFF 1.6 `--compare` (files and
+  folders, patch and report); KUDUTREE 1.8 `--size` and `--duplicates` (and `--remember` for "Over time"); KUDUSYNC 1.8
+  `--sync`/`--all` and `--list`; KUDUCOPY 1.6 `--copy`, `--move`, `--mirror` and `--compare`; KUDUNMAP 1.5
+  `--run-scan` and `--check-router`; KUDUPST 1.9 `--folders`, `--search` and `--export`; KUDUTEXT 1.5 `--transcribe`;
+  KUDURESCUE 1.8 `--drives`, `--find` and `--recover` (never onto the drive being read); KUDUPIX 1.5 `--list`,
+  `--export`, `--albums`, `--tags`, `--people`; KUDUBROWSE 1.16 `--bookmarks` (also as a bookmarks file for other
+  browsers), `--history`, `--read-later`, `--tab-sets` (only reading; nothing sent); KUDUPASS 1.1 `--generate` (new
+  passwords and passphrases; the command line never opens a password file or takes a password). Things that would
+  delete, or that need a password, were left to the windows. KUDUPACK and KUDUCK don't use kudu-common, so they're
+  left for later: KUDUPACK carries 7-Zip, whose own command line already does what a script needs, and KUDUCK's tools
+  could get their own commands as a separate idea.
 
 - **KUDUTEXT 1.4** (choices made by Claude as Azeem asked): a short summary of a finished file, made on the PC so
   nothing leaves it. A *Summary* button on each finished row opens a window that writes what it's about, the main points
