@@ -40,6 +40,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] Open an archive inside an archive in one step. (1.5)
 - [x] Find which archive in a folder holds a given file. (1.3)
 - [x] Split and join big archives (for email or USB sticks). *(Already in KUDUPACK: "Split into parts"; split archives open and extract.)*
+- [x] Open and make files locked with OpenPGP (.gpg) or age (.age), and open more kinds (.zst, .vhdx, .vmdk, .msi and others). (1.8)
 
 ### KUDUDIFF (comparing files)
 - [x] Compare two folders. (1.2)
