@@ -142,8 +142,8 @@ The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier v
       it, turning things off safely with an undo, and comparing with an earlier snapshot.
 - [ ] **KUDUDATA**: open huge CSV, JSON and SQLite files straight away: a table, filters, search, saving a filtered part.
 
-Suggested next, when new apps are wanted again: KUDUSHRINK, KUDUSNAP and KUDUREMOVE (wanted by many, low risk), (the
-PDF editor web app is done: KUDUPDF). KUDUCLONE only once there are people to test them: mistakes there cost people their data.
+Suggested next, when new apps are wanted again: KUDUSHRINK, KUDUSNAP and KUDUREMOVE (wanted by many, low risk). The
+PDF editor web app is done (KUDUPDF). KUDUCLONE only once there are people to test them: mistakes there cost people their data.
 
 **On hold (Azeem, November 2026): no new apps for now. The apps already made are improved first.**
 
