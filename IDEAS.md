@@ -41,6 +41,7 @@ Azeem says "build". When something is built, move it to "Done" at the end with i
 - [x] Find which archive in a folder holds a given file. (1.3)
 - [x] Split and join big archives (for email or USB sticks). *(Already in KUDUPACK: "Split into parts"; split archives open and extract.)*
 - [x] Open and make files locked with OpenPGP (.gpg) or age (.age), and open more kinds (.zst, .vhdx, .vmdk, .msi and others). (1.8)
+- [x] Make ISO disc images from files and folders (window and command line). (1.9)
 
 ### KUDUDIFF (comparing files)
 - [x] Compare two folders. (1.2)
