@@ -125,12 +125,15 @@ The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier v
 - [ ] **KUDURENAME**: rename thousands of files at once by pattern, date taken or music details, with a preview.
 
 ### Web apps (run in the browser, nothing uploaded, like KUDUTUNES)
-- [ ] **A PDF editor**: change text, put pages in order, fill in forms and sign, all in the browser. *(Online PDF sites
-      either charge or upload your files.)*
-- [ ] **A background remover and photo enlarger**: paid sites charge per picture; free models now run in a browser.
-- [ ] **A teleprompter with recording**: the script scrolls while the camera records; the video is saved on the device.
-- [ ] **An invoice and receipt maker**: kept on the device, saved as PDF. *(Small traders pay monthly for this.)*
-- [ ] **A resume builder** that doesn't ask for money at the download step.
+- [x] **A PDF editor**: change text, put pages in order, fill in forms and sign, all in the browser. *(Online PDF sites
+      either charge or upload your files.)* Done as KUDUPDF 1.0.
+- [x] **A background remover and photo enlarger**: paid sites charge per picture; free models now run in a browser.
+      Done as KUDUCUT 1.0.
+- [x] **A teleprompter with recording**: the script scrolls while the camera records; the video is saved on the device.
+      Done as KUDUCUE 1.0.
+- [x] **An invoice and receipt maker**: kept on the device, saved as PDF. *(Small traders pay monthly for this.)* Done
+      as KUDUBILL 1.0.
+- [x] **A resume builder** that doesn't ask for money at the download step. Done as KUDUCV 1.0.
 
 ### For technical people
 - [ ] **KUDULOG**: Windows event logs (.evtx, our own reader) and text logs on one timeline, with instant search, filters,
@@ -139,8 +142,8 @@ The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier v
       it, turning things off safely with an undo, and comparing with an earlier snapshot.
 - [ ] **KUDUDATA**: open huge CSV, JSON and SQLite files straight away: a table, filters, search, saving a filtered part.
 
-Suggested next, when new apps are wanted again: KUDUSHRINK, KUDUSNAP and KUDUREMOVE (wanted by many, low risk), then the
-PDF editor web app. KUDUCLONE only once there are people to test them: mistakes there cost people their data.
+Suggested next, when new apps are wanted again: KUDUSHRINK, KUDUSNAP and KUDUREMOVE (wanted by many, low risk), (the
+PDF editor web app is done: KUDUPDF). KUDUCLONE only once there are people to test them: mistakes there cost people their data.
 
 **On hold (Azeem, November 2026): no new apps for now. The apps already made are improved first.**
 
@@ -361,3 +364,11 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
   site allows it; pause and carry on, even after closing the browser; dropped connections tried again and "Try again"
   for stopped downloads; the list kept for next time (not for private windows); choose the folder, ask each time, or
   sort into folders by type. Files the browser fetches itself get Windows' "from the internet" mark and virus check.
+- **Five web apps** (December 2026, Azeem asked for them; choices made by Claude as Azeem asked), each its own
+  repository, plain JavaScript with no build step, tested in a real browser, online on GitHub Pages, working offline,
+  nothing sent anywhere and nothing loaded from other sites, and listed on the KUDU home page under "In your web
+  browser": **KUDUPDF 1.0** (edit PDFs: pages in order, join, forms, sign, words and pictures, cover or highlight),
+  **KUDUCUT 1.0** (take a photo's background away, or make it bigger and sharper, with models that run in the browser),
+  **KUDUCUE 1.0** (a teleprompter that can record with the camera and microphone, saved on the device), **KUDUBILL 1.0**
+  (invoices, receipts and quotes with tax and discounts in any currency, saved as PDF) and **KUDUCV 1.0** (a CV in three
+  looks, saved as PDF or plain text).
