@@ -147,7 +147,8 @@ The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier v
 Suggested next, when new apps are wanted again: KUDUSHRINK, KUDUSNAP and KUDUREMOVE (wanted by many, low risk). The
 PDF editor web app is done (KUDUPDF). KUDUCLONE only once there are people to test them: mistakes there cost people their data.
 
-**On hold (Azeem, November 2026): no new apps for now. The apps already made are improved first.**
+**On hold (Azeem, November 2026, said again 9 December 2026): no new apps for a while. Don't start or suggest
+new apps until Azeem asks; the apps already made are improved first.**
 
 ## Agreed next for the apps already made (November 2026)
 

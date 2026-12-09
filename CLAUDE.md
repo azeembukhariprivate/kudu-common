@@ -57,6 +57,15 @@ Malayalam.
 
 Follow the "Starting a new KUDU app" checklist in README.md. Azeem creates the GitHub repository; Claude can't.
 
+## Where things stand (9 December 2026)
+
+- **No new apps for a while** (Azeem). Don't start or suggest new apps until he asks; the list waits in `IDEAS.md`.
+- Latest work: KUDUPACK 1.8 (open and make OpenPGP/age locked files, more kinds of file) and 1.9 (make ISO disc images),
+  both released and green.
+- Waiting on Azeem: checking the Malayalam of KUDUPACK's newest texts (76 from 1.8, 13 from 1.9, at the end of
+  `src/KUDUPACK/Lang/ml.txt`); trying a .gpg file, "Lock it for sharing" and making an ISO in the real window; finishing
+  his testing of the apps, after which winget can go ahead (see "Winget").
+
 ## Ideas for later
 
 `IDEAS.md` is the pending list of additions to the apps and possible new apps. Take them one at a time when Azeem asks;
