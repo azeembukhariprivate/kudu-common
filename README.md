@@ -99,6 +99,8 @@ New KUDU apps (C# screens, .NET Framework 4.8, like KUDUTREE) use this shared co
 4. **Test future changes against it.** Add the app to the `app:` list in this repository's
    `.github/workflows/check.yml`, so every change here is built and tested with the new app as well. (The app needs
    a test project at `tests/KUDUNEW.Tests`, as the others have.)
+5. **Add the name rule.** Copy `TRADEMARKS.md` from any app with the new app's name in it, and the line about it at the
+   end of the README's licence part: the code is free to copy, the KUDU names and logos are not.
 
 Copying an existing app's layout (project file, `App.cs`, `Themes/`, installer, workflow) and renaming it is the
 quickest start; the shared files then come from step 1 instead of being copied.
@@ -131,3 +133,5 @@ warns when kudu-common has newer changes that haven't been copied into it yet.
 ## License
 
 [MIT](LICENSE)
+
+The names and logos aren't part of the licence: a changed copy needs a name and logo of its own. See [TRADEMARKS.md](TRADEMARKS.md).
