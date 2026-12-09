@@ -97,7 +97,7 @@ Suggested first: tabs down the side, find any tab, mute a tab, the floating vide
 
 ### All the apps (through kudu-common)
 - [x] Other languages for the apps' text. (November 2026)
-- [x] Command-line options, for scripts. (December 2026; not KUDUPACK or KUDUCK, see Done)
+- [x] Command-line options, for scripts. (December 2026; see Done)
 - [x] A portable mode that keeps settings next to the app instead of in the registry. (December 2026; see Done)
 
 The three suggested first (KUDUTREE's "safe to clean" list, KUDUSYNC's earlier versions of files, KUDUPST's search across files) are done.
@@ -217,9 +217,11 @@ Then: listing the apps in winget (agreed 24 November 2026: each new version sent
   `--export`, `--albums`, `--tags`, `--people`; KUDUBROWSE 1.16 `--bookmarks` (also as a bookmarks file for other
   browsers), `--history`, `--read-later`, `--tab-sets` (only reading; nothing sent); KUDUPASS 1.1 `--generate` (new
   passwords and passphrases; the command line never opens a password file or takes a password). Things that would
-  delete, or that need a password, were left to the windows. KUDUPACK and KUDUCK don't use kudu-common, so they're
-  left for later: KUDUPACK carries 7-Zip, whose own command line already does what a script needs, and KUDUCK's tools
-  could get their own commands as a separate idea.
+  delete, or that need a password, were left to the windows. KUDUPACK and KUDUCK, which don't use kudu-common, got
+  their own copies of `Scripting.cs` and `cli/`: KUDUPACK 1.7 `--list`, `--extract` (files already there kept unless
+  asked; never outside the folder), `--test`, `--create`, `--find` and `--repair`; KUDUCK 1.9 `--resize`, `--convert`,
+  `--watermark`, `--merge`, `--split`, `--compress-pdf`, `--images-to-pdf` and `--pdf-to-images` (results never over
+  the originals). Password-protected archives and PDFs are left to their windows.
 
 - **KUDUTEXT 1.4** (choices made by Claude as Azeem asked): a short summary of a finished file, made on the PC so
   nothing leaves it. A *Summary* button on each finished row opens a window that writes what it's about, the main points
